@@ -1,28 +1,56 @@
-# Nagarathna-Ganesh-Kharvi
-# My Personal Portfolio
+# Hi, I'm Nagarathna Kharvi 👋
 
-Welcome to my personal portfolio! 👋
+💻 Aspiring Software Developer | Java Developer Fresher
 
-I am an aspiring software developer interested in building responsive and user-friendly web applications.
+🚀 Passionate about Software Development, Java Programming & Web Technologies.
 
-## 👩‍💻 About Me
-- Passionate about software development.
-- Interested in Java and Web Development.
-- Always eager to learn new technologies and improve my skills.
+I'm an aspiring software developer with an interest in building applications and solving programming problems. I enjoy learning new technologies, improving my coding skills, and exploring opportunities to grow as a software professional.
 
-## 🛠️ Technologies
+I'm currently strengthening my programming fundamentals and preparing for entry-level software development opportunities.
+
+## 🚀 About Me
+
+- 👩‍💻 Aspiring Java Developer
+- 🌱 Learning and practising Java programming
+- 💡 Interested in Software Development and Web Technologies
+- 🧩 Enjoy solving coding problems and improving logical thinking
+- 📚 Always eager to learn new technologies
+- 🎯 Looking for entry-level Software Developer opportunities
+
+## 💻 Tech Stack
+
+**Programming**
+- Java
+
+**Web Technologies**
 - HTML
 - CSS
-- Java
-- JavaScript
 
-## 🌐 Portfolio Website
+**Tools**
+- Git
+- GitHub
 
-Visit my portfolio here:
+## 🚀 Featured Projects
 
-[My Portfolio](https://nagarathnaganeshkharvi.github.io/)
+### 🌐 Personal Portfolio Website
+Created a personal portfolio website to showcase my profile and introduce my skills and professional interests.
 
-## 📫 Contact
-Feel free to connect with me for opportunities and collaboration.
+**Technologies:** HTML, CSS
 
-Thank you for visiting my repository! 😊
+🔗 [Visit My Portfolio](https://nagarathnaganeshkharvi.github.io/)
+
+## 🎯 Career Goals
+
+- Improve my Java programming and problem-solving skills.
+- Build practical software development projects.
+- Learn modern web development technologies.
+- Grow as a software developer and contribute to real-world projects.
+
+## 📫 Connect With Me
+
+- **GitHub:** [Nagarathnaganeshkharvi](https://github.com/Nagarathnaganeshkharvi)
+- **Portfolio:** [My Portfolio Website](https://nagarathnaganeshkharvi.github.io/)
+
+---
+
+⭐ Thank you for visiting my GitHub profile!
